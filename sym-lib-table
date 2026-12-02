@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "UNO_Q_Lib")(type "KiCad")(uri "${KIPRJMOD}/UNO_Q_Lib.kicad_sym")(options "")(descr "UNOQ-MIPI-DISP-CAM-SHIELD Symbols"))
+)

@@ -1,0 +1,18 @@
+# KiCad temporary, lock, cache, and backup files
+~*.lck
+*.lck
+*-backups/
+_autosave-*
+*.bak
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*-save.pro
+*-save.kicad_pcb
+fp-info-cache
+sym-info-cache
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+*.swp
+*~

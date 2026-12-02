@@ -1,0 +1,11 @@
+Reference,Quantity,Value,Footprint,Manufacturer,MPN,LCSC_Part,Description
+"J1, J2",2,FTSH-130-01-L-DV-TR,UNO_Q_Footprints:SAMTEC_FTSH-130-01-L-DV-TR,Samtec,FTSH-130-01-L-DV-TR,C2858894,"60-Pin (2x30) 1.27mm High-Speed SMD Header (Top, mates with Arduino UNO Q JMEDIA & JMISC)"
+"J5, J6",2,FLE-130-01-G-DV,UNO_Q_Footprints:SAMTEC_FLE-130-01-G-DV,Samtec,FLE-130-01-G-DV,C5155551,"60-Pin (2x30) 1.27mm High-Speed SMD Socket (Bottom passthrough for JMEDIA & JMISC)"
+"J3, J4, J7",3,68712214022,UNO_Q_Footprints:68712214022,Wurth Elektronik,68712214022,C132506,"22-Pin 0.5mm Pitch FPC/FFC MIPI Connector (J3/J4: Dual CSI-2 Cameras; J7: 4-Lane MIPI-DSI Display matching Arduino UNO Media Carrier)"
+"U1, U2",2,TCA9406DCTR,UNO_Q_Footprints:SOP65P400X130-8N,Texas Instruments,TCA9406DCTR,C337496,"Dual Bidirectional 1.8V-to-3.3V I2C Bus and SMBus Voltage-Level Translator (SSOP-8 / DCT)"
+"Q1, Q2",2,BSS816NWH6327XTSA1,UNO_Q_Footprints:SOT-323,Infineon / HXY,BSS816NWH6327XTSA1,C22366684,"N-Channel Logic-Level MOSFET SOT-323 (1.8V Vgs Rated) for Camera PWDN/ENABLE Level Shifting"
+"R1, R2",2,10k 1%,UNO_Q_Footprints:R0402,Uniroyal,0402WGF1002TCE,C25744,"10k Ohm 1% 1/16W 0402 SMD Resistor (CSI0_PWDN / CSI1_PWDN 3.3V Pull-Up)"
+"R3, R4",2,1k 1%,UNO_Q_Footprints:R0402,Uniroyal,0402WGF1001TCE,C11702,"1k Ohm 1% 1/16W 0402 SMD Resistor (SOC_IO28 / SOC_IO18 MOSFET Gate Series Resistor)"
+"C1, C3, C9",3,10uF 6.3V/10V,UNO_Q_Footprints:C0402,Samsung Electro-Mechanics,CL05A106MQ5NUNC,C15525,"10uF 6.3V/10V X5R 0402 MLCC Bulk Decoupling Capacitor (CAMERA0, CAMERA1 & DSI0 3.3V Supplies)"
+"C2, C4, C5, C6, C7, C8, C10",7,100nF 16V,UNO_Q_Footprints:C0402,Samsung Electro-Mechanics,CL05B104KO5NNNC,C1525,"100nF 16V X7R 0402 MLCC High-Frequency Decoupling Capacitor (CAMERA0/1, DSI0 & TCA9406 1.8V/3.3V Rails)"
+"TP1, TP2, TP3, TP4",4,TestPoint,UNO_Q_Footprints:Testpoint,N/A,DNP,DNP,"SMD Test Points on Bottom Layer (VDD3.3, VDD1.8V, GND)"

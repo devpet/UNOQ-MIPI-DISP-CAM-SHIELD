@@ -1,0 +1,615 @@
+** Drc report for UNOQ-MIPI-DISP-CAM-SHIELD.kicad_pcb **
+** Created on 2026-12-03T00:48:39 **
+** Report includes: Errors, Warnings **
+
+** Found 199 DRC violations **
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(172.7312 mm, 123.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(166.7312 mm, 119.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(131.7311 mm, 117.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(131.7311 mm, 129.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(139.7311 mm, 85.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(163.7311 mm, 113.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(147.7311 mm, 89.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(160.7311 mm, 127.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(133.7311 mm, 81.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(164.7311 mm, 87.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(146.7311 mm, 103.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(146.7311 mm, 111.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(140.7311 mm, 99.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(166.7312 mm, 79.9155 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(177.7312 mm, 101.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(172.7312 mm, 99.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(177.7312 mm, 85.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(145.7311 mm, 105.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(181.7312 mm, 101.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(158.7311 mm, 95.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(149.7311 mm, 97.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(175.7312 mm, 129.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(147.2500 mm, 81.8000 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(144.2500 mm, 81.8000 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(161.7311 mm, 125.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(167.7312 mm, 85.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(165.7311 mm, 129.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(145.7500 mm, 81.8000 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(143.7311 mm, 125.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(121.7311 mm, 81.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(149.7311 mm, 129.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(166.7312 mm, 87.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(140.7311 mm, 111.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(164.7311 mm, 119.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(117.7311 mm, 105.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(167.7312 mm, 81.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(162.7311 mm, 115.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(139.7311 mm, 101.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(153.7311 mm, 105.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(142.7311 mm, 99.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(157.7311 mm, 105.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(142.7311 mm, 103.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(160.7311 mm, 111.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(115.7311 mm, 101.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(180.7312 mm, 99.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(121.7311 mm, 101.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(176.7312 mm, 83.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(155.7311 mm, 125.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(141.7311 mm, 129.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(161.7311 mm, 105.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(173.7312 mm, 81.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(154.7311 mm, 91.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(153.7311 mm, 101.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(121.7311 mm, 93.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(166.7312 mm, 91.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(172.7312 mm, 115.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(143.7311 mm, 109.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(147.7311 mm, 101.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(151.7311 mm, 113.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(138.7311 mm, 119.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(154.7311 mm, 87.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(153.7311 mm, 125.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(143.7311 mm, 97.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(121.7311 mm, 105.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(156.7311 mm, 111.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(141.7311 mm, 125.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(134.7311 mm, 127.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(145.7311 mm, 129.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(176.7312 mm, 79.9155 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(124.7311 mm, 127.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(145.7311 mm, 97.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(144.7311 mm, 111.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(150.7311 mm, 99.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(157.7311 mm, 113.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(141.7311 mm, 85.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(164.7311 mm, 111.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(119.7311 mm, 101.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(146.7311 mm, 127.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(148.7311 mm, 95.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(174.7312 mm, 127.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(154.7311 mm, 111.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(117.7311 mm, 81.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(143.7311 mm, 129.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(116.7311 mm, 119.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(139.7311 mm, 113.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(160.7311 mm, 119.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(177.7312 mm, 89.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(164.7311 mm, 95.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(178.7312 mm, 107.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(124.7311 mm, 79.9155 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(137.7311 mm, 121.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(177.7312 mm, 129.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(167.7312 mm, 129.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(168.7312 mm, 127.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(180.7312 mm, 107.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(162.7311 mm, 107.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(155.7311 mm, 101.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(131.7311 mm, 85.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(167.7312 mm, 101.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(177.7312 mm, 81.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(149.7311 mm, 125.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(163.7311 mm, 129.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(160.7311 mm, 87.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(181.7312 mm, 121.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(175.7312 mm, 81.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(146.7311 mm, 119.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(172.7312 mm, 79.9155 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(158.7311 mm, 107.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(170.7312 mm, 83.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(134.7311 mm, 83.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(167.7312 mm, 93.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(116.7311 mm, 127.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(167.7312 mm, 105.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(159.7311 mm, 129.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(137.7311 mm, 117.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(162.7311 mm, 79.9155 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(177.7312 mm, 113.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(161.7311 mm, 109.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(144.7311 mm, 103.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(153.7311 mm, 129.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(140.7311 mm, 103.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(149.7311 mm, 109.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(164.7311 mm, 91.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(136.7311 mm, 83.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(172.7312 mm, 107.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(156.7311 mm, 107.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(145.7311 mm, 109.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(169.7312 mm, 129.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(136.7311 mm, 103.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(161.7311 mm, 101.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(152.7311 mm, 127.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(172.7312 mm, 91.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(140.7311 mm, 119.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(171.7312 mm, 81.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(130.7311 mm, 127.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(162.7311 mm, 99.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(120.7311 mm, 91.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(144.7311 mm, 95.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(128.7311 mm, 83.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(149.7311 mm, 89.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(165.7311 mm, 85.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(177.7312 mm, 125.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(166.7312 mm, 115.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(172.7312 mm, 83.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(155.7311 mm, 129.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(116.7311 mm, 79.9155 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(180.7312 mm, 127.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(145.7311 mm, 125.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(137.7311 mm, 85.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(136.7311 mm, 79.9155 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(168.7312 mm, 79.9155 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(154.7311 mm, 103.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(180.7312 mm, 115.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(159.7311 mm, 85.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(150.7311 mm, 95.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(169.7312 mm, 125.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(178.7312 mm, 91.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(148.7311 mm, 91.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(146.7311 mm, 91.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(179.7312 mm, 93.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(158.7311 mm, 127.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(171.7312 mm, 125.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(147.7311 mm, 113.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(174.7312 mm, 83.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(156.7311 mm, 115.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(146.7311 mm, 99.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(178.7312 mm, 115.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(146.7311 mm, 95.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(165.7311 mm, 101.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(148.7311 mm, 99.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(151.7500 mm, 81.8000 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(137.7311 mm, 97.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(138.7311 mm, 79.9155 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(135.7311 mm, 113.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(122.7311 mm, 127.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(166.7312 mm, 111.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(159.7311 mm, 93.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(150.7311 mm, 127.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(163.7311 mm, 89.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(143.7311 mm, 105.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(125.7311 mm, 81.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(154.7311 mm, 95.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(150.7311 mm, 91.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(125.7311 mm, 129.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(166.7312 mm, 83.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(173.7312 mm, 125.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(165.7311 mm, 105.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(150.7311 mm, 115.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(137.7311 mm, 125.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(115.7311 mm, 81.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(174.7312 mm, 79.9155 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(150.7311 mm, 103.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(178.7312 mm, 127.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(137.7311 mm, 129.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(140.7311 mm, 127.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(151.7311 mm, 129.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(148.7311 mm, 119.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(155.7311 mm, 113.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: netclass 'Default'; error
+    @(178.7312 mm, 103.9156 mm): Via [/GND] on Top Layer [1] - Bottom Layer 1
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

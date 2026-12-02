@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "UNO_Q_Footprints")(type "KiCad")(uri "${KIPRJMOD}/UNO_Q_Footprints.pretty")(options "")(descr "UNOQ-MIPI-DISP-CAM-SHIELD Footprints"))
+)

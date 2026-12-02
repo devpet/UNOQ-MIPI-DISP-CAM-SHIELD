@@ -1,0 +1,245 @@
+{
+  "Header": {
+    "GenerationSoftware": {
+      "Vendor": "KiCad",
+      "Application": "Pcbnew",
+      "Version": "10.0.8-10.0.8~ubuntu26.04.1"
+    },
+    "CreationDate": "2026-12-03T00:51:01+07:00"
+  },
+  "GeneralSpecs": {
+    "ProjectId": {
+      "Name": "UNOQ-MIPI-DISP-CAM-SHIELD",
+      "GUID": "554e4f51-2d4d-4495-9049-2d444953502d",
+      "Revision": "rev?"
+    },
+    "Size": {
+      "X": 68.63,
+      "Y": 53.39
+    },
+    "LayerNumber": 4,
+    "BoardThickness": 1.5971,
+    "Finish": "None"
+  },
+  "DesignRules": [
+    {
+      "Layers": "Outer",
+      "PadToPad": 0.127,
+      "PadToTrack": 0.127,
+      "TrackToTrack": 0.127,
+      "MinLineWidth": 0.2,
+      "TrackToRegion": 0.15,
+      "RegionToRegion": 0.15
+    },
+    {
+      "Layers": "Inner",
+      "PadToPad": 0.127,
+      "PadToTrack": 0.127,
+      "TrackToTrack": 0.127,
+      "MinLineWidth": 0.2,
+      "TrackToRegion": 0.15,
+      "RegionToRegion": 0.15
+    }
+  ],
+  "FilesAttributes": [
+    {
+      "Path": "UNOQ-MIPI-DISP-CAM-SHIELD-Top Layer [1].gtl",
+      "FileFunction": "Copper,L1,Top",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "UNOQ-MIPI-DISP-CAM-SHIELD-Top Layer.g1",
+      "FileFunction": "Copper,L2,Inr",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "UNOQ-MIPI-DISP-CAM-SHIELD-Bottom Layer.g2",
+      "FileFunction": "Copper,L3,Inr",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "UNOQ-MIPI-DISP-CAM-SHIELD-Bottom Layer 1.gbl",
+      "FileFunction": "Copper,L4,Bot",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "UNOQ-MIPI-DISP-CAM-SHIELD-F_Adhesive.gta",
+      "FileFunction": "Glue,Top",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "UNOQ-MIPI-DISP-CAM-SHIELD-B_Adhesive.gba",
+      "FileFunction": "Glue,Bot",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "UNOQ-MIPI-DISP-CAM-SHIELD-Top Paste.gtp",
+      "FileFunction": "SolderPaste,Top",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "UNOQ-MIPI-DISP-CAM-SHIELD-Bottom Paste.gbp",
+      "FileFunction": "SolderPaste,Bot",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "UNOQ-MIPI-DISP-CAM-SHIELD-Top Overlay.gto",
+      "FileFunction": "Legend,Top",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "UNOQ-MIPI-DISP-CAM-SHIELD-Bottom Overlay.gbo",
+      "FileFunction": "Legend,Bot",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "UNOQ-MIPI-DISP-CAM-SHIELD-Top Solder.gts",
+      "FileFunction": "SolderMask,Top",
+      "FilePolarity": "Negative"
+    },
+    {
+      "Path": "UNOQ-MIPI-DISP-CAM-SHIELD-Bottom Solder.gbs",
+      "FileFunction": "SolderMask,Bot",
+      "FilePolarity": "Negative"
+    },
+    {
+      "Path": "UNOQ-MIPI-DISP-CAM-SHIELD-User_Drawings.gbr",
+      "FileFunction": "Other,User",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "UNOQ-MIPI-DISP-CAM-SHIELD-User_Comments.gbr",
+      "FileFunction": "Other,User",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "UNOQ-MIPI-DISP-CAM-SHIELD-User_Eco1.gbr",
+      "FileFunction": "Other,User",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "UNOQ-MIPI-DISP-CAM-SHIELD-User_Eco2.gbr",
+      "FileFunction": "Other,User",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "UNOQ-MIPI-DISP-CAM-SHIELD-Edge_Cuts.gm1",
+      "FileFunction": "Profile",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "UNOQ-MIPI-DISP-CAM-SHIELD-Top Designator.gbr",
+      "FileFunction": "AssemblyDrawing,Top",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "UNOQ-MIPI-DISP-CAM-SHIELD-Bottom Designator.gbr",
+      "FileFunction": "AssemblyDrawing,Bot",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "UNOQ-MIPI-DISP-CAM-SHIELD-Mechanical 1.gbr",
+      "FileFunction": "Other,User",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "UNOQ-MIPI-DISP-CAM-SHIELD-Top 3D Body.gbr",
+      "FileFunction": "Other,User",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "UNOQ-MIPI-DISP-CAM-SHIELD-Bottom 3D Body.gbr",
+      "FileFunction": "Other,User",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "UNOQ-MIPI-DISP-CAM-SHIELD-User_4.gbr",
+      "FileFunction": "Other,User",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "UNOQ-MIPI-DISP-CAM-SHIELD-Mechanical 13.gbr",
+      "FileFunction": "Other,User",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "UNOQ-MIPI-DISP-CAM-SHIELD-Mechanical 14.gbr",
+      "FileFunction": "Other,User",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "UNOQ-MIPI-DISP-CAM-SHIELD-Mechanical 15.gbr",
+      "FileFunction": "Other,User",
+      "FilePolarity": "Positive"
+    }
+  ],
+  "MaterialStackup": [
+    {
+      "Type": "Legend",
+      "Name": "Top Silk Screen"
+    },
+    {
+      "Type": "SolderPaste",
+      "Name": "Top Solder Paste"
+    },
+    {
+      "Type": "SolderMask",
+      "Thickness": 0.01,
+      "Name": "Top Solder Mask"
+    },
+    {
+      "Type": "Copper",
+      "Thickness": 0.035,
+      "Name": "Top Layer [1]"
+    },
+    {
+      "Type": "Dielectric",
+      "Thickness": 0.203,
+      "Material": "PP-006",
+      "Name": "Top Layer [1]/Top Layer",
+      "Notes": "Type: dielectric layer 1 (from Top Layer [1] to Top Layer)"
+    },
+    {
+      "Type": "Copper",
+      "Thickness": 0.0356,
+      "Name": "Top Layer"
+    },
+    {
+      "Type": "Dielectric",
+      "Thickness": 1.03,
+      "Material": "FR-4",
+      "Name": "Top Layer/Bottom Layer",
+      "Notes": "Type: dielectric layer 2 (from Top Layer to Bottom Layer)"
+    },
+    {
+      "Type": "Copper",
+      "Thickness": 0.0356,
+      "Name": "Bottom Layer"
+    },
+    {
+      "Type": "Dielectric",
+      "Thickness": 0.203,
+      "Material": "PP-006",
+      "Name": "Bottom Layer/Bottom Layer 1",
+      "Notes": "Type: dielectric layer 3 (from Bottom Layer to Bottom Layer 1)"
+    },
+    {
+      "Type": "Copper",
+      "Thickness": 0.035,
+      "Name": "Bottom Layer 1"
+    },
+    {
+      "Type": "SolderMask",
+      "Thickness": 0.01,
+      "Name": "Bottom Solder Mask"
+    },
+    {
+      "Type": "SolderPaste",
+      "Name": "Bottom Solder Paste"
+    },
+    {
+      "Type": "Legend",
+      "Name": "Bottom Silk Screen"
+    }
+  ]
+}

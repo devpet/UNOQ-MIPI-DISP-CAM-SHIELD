@@ -1,0 +1,35 @@
+### Footprint positions - created on 2026-12-03T00:50:50 ###
+### Printed by KiCad version 10.0.8-10.0.8~ubuntu26.04.1
+## Unit = inches, Angle = deg.
+## Side : All
+# Ref     Val                            Package                          PosX       PosY       Rot  Side
+J5        FLE-130-01-G-DV                SAMTEC_FLE-130-01-G-DV         4.9565    -4.1336  -90.0000  bottom
+J6        FLE-130-01-G-DV                SAMTEC_FLE-130-01-G-DV         6.8010    -4.1336  -90.0000  bottom
+TP1       Test_Point_Pad                 Testpoint                      5.3626    -4.2490   90.0000  bottom
+TP2       Test_Point_Pad                 Testpoint                      5.2544    -4.2490   90.0000  bottom
+TP3       Test_Point_Pad                 Testpoint                      5.2544    -4.3769   90.0000  bottom
+TP4       Test_Point_Pad                 Testpoint                      5.3626    -4.3769   90.0000  bottom
+C1        CAP_CER_0.1UF_16V_X7R_0402     C0402                          4.7327    -3.2844  -90.0000  top
+C2        CAP_CER_0.1UF_16V_X7R_0402     C0402                          4.7819    -3.2844  -90.0000  top
+C3        CAP_CER_0.1UF_16V_X7R_0402     C0402                          4.7229    -4.3671  -90.0000  top
+C4        CAP_CER_0.1UF_16V_X7R_0402     C0402                          4.7721    -4.3671  -90.0000  top
+C5        CAP_CER_0.1UF_16V_X7R_0402     C0402                          5.3076    -4.1086  -90.0000  top
+C6        CAP_CER_0.1UF_16V_X7R_0402     C0402                          5.3002    -4.6193  180.0000  top
+C7        CAP_CER_0.1UF_16V_X7R_0402     C0402                          5.3076    -4.9377   90.0000  top
+C8        CAP_CER_0.1UF_16V_X7R_0402     C0402                          5.2937    -3.7864  180.0000  top
+C9        CAP_CER_10UF_10V_X5R_0402      C0402                          6.2008    -3.2844  -90.0000  top
+C10       CAP_CER_0.1UF_16V_X7R_0402     C0402                          6.2756    -3.2844  -90.0000  top
+J1        FTSH-130-01-L-DV-TR            SAMTEC_FTSH-130-01-L-DV-TR     4.9565    -4.1336  -90.0000  top
+J2        FTSH-130-01-L-DV-TR            SAMTEC_FTSH-130-01-L-DV-TR     6.8010    -4.1336  -90.0000  top
+J3        68712214022                    68712214022                    4.5965    -4.6590  -90.0000  top
+J4        68712214022                    68712214022                    4.5965    -3.6090  -90.0000  top
+J7        68712214022                    68712214022                    5.8268    -3.1840  180.0000  top
+Q1        BSS816NWH6327XTSA1             SOT-323                        5.2544    -4.4950  180.0000  top
+Q2        BSS816NWH6327XTSA1             SOT-323                        5.2544    -3.5797  180.0000  top
+R1        RES_SMD_10K_OHM_1%_1/16W_0402  R0402                          5.2347    -4.4064  180.0000  top
+R2        RES_SMD_10K_OHM_1%_1/16W_0402  R0402                          5.2347    -3.4911  180.0000  top
+R3        RES_SMD_1K_OHM_1%_1/16W_0402   R0402                          5.3626    -4.5212  180.0000  top
+R4        RES_SMD_1K_OHM_1%_1/16W_0402   R0402                          5.3626    -3.6042  180.0000  top
+U1        TCA9406DCTR                    SOP65P400X130-8N               5.2937    -4.7608  -90.0000  top
+U2        TCA9406DCTR                    SOP65P400X130-8N               5.2937    -3.9340  -90.0000  top
+## End
