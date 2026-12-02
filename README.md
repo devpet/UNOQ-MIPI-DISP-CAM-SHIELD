@@ -5,6 +5,7 @@
 [![Hardware Revision](https://img.shields.io/badge/Hardware-REV%201.0-blue)](#specifications)
 [![EDA Tool](https://img.shields.io/badge/KiCad-10.0-314CB0)](UNOQ-MIPI-DISP-CAM-SHIELD.kicad_pro)
 [![ERC / DRC](https://img.shields.io/badge/ERC%20%2F%20DRC-0%20Violations-brightgreen)](drc_report.txt)
+[![Interactive 3D Viewer](https://img.shields.io/badge/3D%20PCB-Interactive%20Viewer-00A86B)](https://3dviewer.net/#model=https://raw.githubusercontent.com/devpet/UNOQ-MIPI-DISP-CAM-SHIELD/main/exports/UNOQ-MIPI-DISP-CAM-SHIELD.glb)
 [![License](https://img.shields.io/badge/License-Apache--2.0-orange)](LICENSE)
 
 **UNOQ-MIPI-DISP-CAM-SHIELD** is an open-source 4-layer multimedia expansion shield designed in **KiCad 10** for the **Arduino UNO Q** (`ABX00162` / `ABX00173`, powered by the Qualcomm Dragonwing **QRB2210** MPU + **STM32U585** MCU). It breaks out the Arduino UNO Q's high-density 60-pin `JMEDIA` and `JMISC` headers into industry-standard **22-pin 0.5 mm FPC** interfaces for **one 4-lane MIPI-DSI touch display** and **two 4-lane MIPI CSI-2 cameras**, while preserving full stackable passthrough connectivity.
@@ -13,11 +14,17 @@
 
 ## 3D Board Preview
 
-### Isometric 3D Views (Top & Bottom)
+> **Interactive 3D Rotation in Browser (Click to Open & Spin/Zoom):**
+>
+> [![Open Full-Color 3D PCB Viewer (GLB)](https://img.shields.io/badge/Open%20Interactive%203D%20PCB%20(Full--Color%20GLB)-00A86B?style=for-the-badge)](https://3dviewer.net/#model=https://raw.githubusercontent.com/devpet/UNOQ-MIPI-DISP-CAM-SHIELD/main/exports/UNOQ-MIPI-DISP-CAM-SHIELD.glb)
+> [![Open 3D STEP Viewer](https://img.shields.io/badge/Open%20Interactive%203D%20CAD%20(STEP)-0078D4?style=for-the-badge)](https://3dviewer.net/#model=https://raw.githubusercontent.com/devpet/UNOQ-MIPI-DISP-CAM-SHIELD/main/exports/UNOQ-MIPI-DISP-CAM-SHIELD.step)
+> [![Download STEP File](https://img.shields.io/badge/Download%20STEP%20CAD-555555?style=for-the-badge)](exports/UNOQ-MIPI-DISP-CAM-SHIELD.step)
+
+### Isometric 3D Views (Top & Bottom — Click Image for Interactive 3D)
 
 | Top Isometric View | Bottom Isometric View |
 | :---: | :---: |
-| ![3D Isometric Top View](exports/PCB_3D_Iso_Top.png) | ![3D Isometric Bottom View](exports/PCB_3D_Iso_Bottom.png) |
+| [![3D Isometric Top View](exports/PCB_3D_Iso_Top.png)](https://3dviewer.net/#model=https://raw.githubusercontent.com/devpet/UNOQ-MIPI-DISP-CAM-SHIELD/main/exports/UNOQ-MIPI-DISP-CAM-SHIELD.glb) | [![3D Isometric Bottom View](exports/PCB_3D_Iso_Bottom.png)](https://3dviewer.net/#model=https://raw.githubusercontent.com/devpet/UNOQ-MIPI-DISP-CAM-SHIELD/main/exports/UNOQ-MIPI-DISP-CAM-SHIELD.glb) |
 
 ### Orthographic 3D Layout Views (Top & Bottom)
 
@@ -163,6 +170,8 @@ UNOQ-MIPI-DISP-CAM-SHIELD/
 ├── UNOQ-MIPI-DISP-CAM-SHIELD_Design.md   # Detailed Hardware Design Notes
 ├── erc_report.txt / drc_report.txt       # Clean KiCad ERC & DRC Verification Logs
 ├── exports/
+│   ├── UNOQ-MIPI-DISP-CAM-SHIELD.step           # 3D Mechanical CAD Assembly (STEP)
+│   ├── UNOQ-MIPI-DISP-CAM-SHIELD.glb            # Full-Color 3D PCB Model (Binary glTF)
 │   ├── UNOQ-MIPI-DISP-CAM-SHIELD_Schematic.pdf  # Exported PDF Schematic
 │   ├── UNOQ-MIPI-DISP-CAM-SHIELD_BOM.csv        # Production Bill of Materials
 │   ├── UNOQ-MIPI-DISP-CAM-SHIELD_CPL.pos        # Pick-and-Place (Centroid) File
@@ -172,6 +181,8 @@ UNOQ-MIPI-DISP-CAM-SHIELD/
 └── doc/                                         # Component & Host Datasheets / Schematics
 ```
 
+- **3D Mechanical CAD (`.step`)**: [`exports/UNOQ-MIPI-DISP-CAM-SHIELD.step`](exports/UNOQ-MIPI-DISP-CAM-SHIELD.step)
+- **Full-Color 3D Model (`.glb`)**: [`exports/UNOQ-MIPI-DISP-CAM-SHIELD.glb`](exports/UNOQ-MIPI-DISP-CAM-SHIELD.glb)
 - **PDF Schematic**: [`exports/UNOQ-MIPI-DISP-CAM-SHIELD_Schematic.pdf`](exports/UNOQ-MIPI-DISP-CAM-SHIELD_Schematic.pdf)
 - **Gerbers & Drill Files**: [`exports/gerbers/`](exports/gerbers/)
 - **Pick-and-Place (CPL)**: [`exports/UNOQ-MIPI-DISP-CAM-SHIELD_CPL.pos`](exports/UNOQ-MIPI-DISP-CAM-SHIELD_CPL.pos)
