@@ -37,26 +37,26 @@ This document summarizes the complete KiCad 10 hardware design `(relative to rep
 
 ```mermaid
 flowchart LR
-    subgraph UNOQ["Arduino UNO Q (QRB2210 SoC)"]
-        JM["JMEDIA (60-Pin 1.27mm)<br/>1.8V High-Speed Domain"]
-        JMC["JMISC (60-Pin 1.27mm)<br/>Power & SoC GPIO Domain"]
+    subgraph UNOQ ["Arduino UNO Q (QRB2210 SoC)"]
+        JM["JMEDIA 60-Pin (1.8V High-Speed)"]
+        JMC["JMISC 60-Pin (Power and SoC GPIO)"]
     end
 
-    subgraph PCB["UNOQ-MIPI-DISP-CAM-SHIELD"]
-        J1["J1: Samtec FTSH-130-01-L-DV-TR<br/>(JMEDIA Top Mate)"]
-        J2["J2: Samtec FTSH-130-01-L-DV-TR<br/>(JMISC Top Mate)"]
-        J5["J5: Samtec FLE-130-01-G-DV<br/>(JMEDIA Bottom Passthrough)"]
-        J6["J6: Samtec FLE-130-01-G-DV<br/>(JMISC Bottom Passthrough)"]
+    subgraph PCB ["UNOQ-MIPI-DISP-CAM-SHIELD"]
+        J1["J1: Samtec FTSH-130-01-L-DV-TR (JMEDIA Top)"]
+        J2["J2: Samtec FTSH-130-01-L-DV-TR (JMISC Top)"]
+        J5["J5: Samtec FLE-130-01-G-DV (JMEDIA Bottom)"]
+        J6["J6: Samtec FLE-130-01-G-DV (JMISC Bottom)"]
 
-        U1["U1: TCA9406DCTR<br/>1.8V ↔ 3.3V I2C0 Translator"]
-        U2["U2: TCA9406DCTR<br/>1.8V ↔ 3.3V I2C1 Translator"]
+        U1["U1: TCA9406DCTR (1.8V to 3.3V I2C0)"]
+        U2["U2: TCA9406DCTR (1.8V to 3.3V I2C1)"]
 
-        Q1["Q1: BSS816NW + R1/R3<br/>CSI0_PWDN Level Shifter"]
-        Q2["Q2: BSS816NW + R2/R4<br/>CSI1_PWDN Level Shifter"]
+        Q1["Q1: BSS816NW + R1/R3 (CSI0_PWDN Shifter)"]
+        Q2["Q2: BSS816NW + R2/R4 (CSI1_PWDN Shifter)"]
 
-        J7["J7: 22-Pin 0.5mm FPC<br/>DSI0 Display (4-Lane MIPI-DSI)"]
-        J3["J3: 22-Pin 0.5mm FPC<br/>CAM0 (4-Lane CSI0)"]
-        J4["J4: 22-Pin 0.5mm FPC<br/>CAM1 (4-Lane CSI1)"]
+        J7["J7: DSI0 Display (22-Pin 4-Lane MIPI-DSI)"]
+        J3["J3: CAM0 Camera (22-Pin 4-Lane CSI0)"]
+        J4["J4: CAM1 Camera (22-Pin 4-Lane CSI1)"]
     end
 
     JM --> J1
@@ -64,9 +64,9 @@ flowchart LR
     J1 -->|"JMEDIA Passthrough"| J5
     J2 -->|"Audio/MCU Passthrough"| J6
 
-    J1 -->|"DSI0 L0..L3, CLK (100Ω Diff, 33.40mm Matched)"| J7
-    J1 -->|"CSI0 D0..D3, CLK, MCLK (100Ω Diff)"| J3
-    J1 -->|"CSI1 D0..D3, CLK, MCLK (100Ω Diff)"| J4
+    J1 -->|"DSI0 L0..L3, CLK (100 Ohm Diff, 33.40mm)"| J7
+    J1 -->|"CSI0 D0..D3, CLK, MCLK (100 Ohm Diff)"| J3
+    J1 -->|"CSI1 D0..D3, CLK, MCLK (100 Ohm Diff)"| J4
 
     J1 -->|"CSI0_SCL_L / SDA_L (1.8V)"| U1
     U1 -->|"CSI0_SCL / SDA (3.3V)"| J3
